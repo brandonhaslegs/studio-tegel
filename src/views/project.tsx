@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/footer";
 import { ProjectCard } from "@/components/project-card";
@@ -21,11 +22,16 @@ const relatedCount = 4;
 
 export function ProjectPage({ slug }: { slug: string }) {
   const locale = useLocale();
+  // From 768px the gallery has two columns: landscape photos take a whole row, and if the
+  // portraits don't pair up evenly, the last one sits alone in its row, centred.
+  const [landscape, setLandscape] = useState<Record<string, boolean>>({});
   const project = projectBySlug[slug];
   if (!project) notFound();
   const text = copy[locale];
   const title = project.title[locale];
   const galleryPhotos = [...project.gallery.slice(1), project.gallery[0]];
+  const portraits = galleryPhotos.filter((image) => !landscape[image]);
+  const lonePortrait = portraits.length % 2 ? portraits.at(-1) : undefined;
   const position = projects.indexOf(project);
   const otherProjects = Array.from({ length: relatedCount }, (_, offset) => projects[(position + offset + 1) % projects.length]);
   const details: [string, React.ReactNode][] = [
@@ -54,8 +60,8 @@ export function ProjectPage({ slug }: { slug: string }) {
           </div>)}
         </section>
       </Reveal>
-      <section className="grid grid-cols-1 gap-4 px-4 pb-24 md:px-8 md:pb-40">
-        {galleryPhotos.map((image, index) => <Reveal delay={Math.min(index * 0.04, 0.2)} key={image}><GalleryImage alt={text.view(plain(title), index + 2)} className="block h-auto w-full" decoding="async" loading="lazy" src={image} /></Reveal>)}
+      <section className="project-gallery grid grid-cols-1 gap-4 px-4 pb-24 md:px-8 md:pb-40">
+        {galleryPhotos.map((image, index) => <Reveal className={landscape[image] ? "gallery-wide" : image === lonePortrait ? "gallery-lone" : ""} delay={Math.min(index * 0.04, 0.2)} key={image}><GalleryImage alt={text.view(plain(title), index + 2)} className="block h-auto w-full" decoding="async" loading="lazy" onShape={(wide) => setLandscape((shapes) => shapes[image] === wide ? shapes : { ...shapes, [image]: wide })} src={image} /></Reveal>)}
       </section>
       <section className="bg-paper px-4 py-24 md:px-8 md:py-40">
         <Reveal><h2 className="headline max-w-4xl">{text.more}</h2></Reveal>

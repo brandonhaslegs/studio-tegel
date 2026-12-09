@@ -42,7 +42,7 @@ const recentProjects: Project[] = [
     credits: { de: "Entwurf: Gräf · Ausführungsplanung & Bau", en: "Design: Gräf · detailing & build" },
     description: {
       de: "Drei Arbeiten für einen Raum. Die Akustikwand ist aus den abgehängten Deckenmodulen der ehemaligen Terminalhalle des Flughafens Tegel gebaut. Die Stacked Stories sind modulare Regale in drei Größen aus geretteter Spanplatte aus dem Messebau. Der Konferenztisch ist aus Fliesen zusammengesetzt, gefertigt aus geretteten Materialien aus ganz Berlin: Linoleum, Gründerzeitdielen, CNC-Opferplatten und mehr.",
-      en: "Three pieces for one space. The acoustic wall is built from the suspended ceiling modules of the former terminal hall at Berlin Tegel Airport. Stacked Stories is a modular shelving system in three sizes, made from particle board salvaged from trade-fair construction. The conference table is pieced together from tiles cut from materials salvaged across Berlin: linoleum, Gründerzeit floorboards, CNC spoil boards and more.",
+      en: "Three pieces for one space. The acoustic wall is built from the suspended ceiling modules of the former terminal hall at Berlin Tegel Airport. Stacked Stories is a modular shelving system in three sizes, made from particle board salvaged from old trade-fair stands. The conference table is pieced together from tiles cut from materials salvaged across Berlin: linoleum, Gründerzeit floorboards, CNC spoil boards and more.",
     },
   },
   {
@@ -54,7 +54,7 @@ const recentProjects: Project[] = [
     credits: ownDesign,
     description: {
       de: "Hier ist alles gerettet. Die Arbeitsplatte ist aus 40 mm Multiplex aus den Check-in-Tresen des Flughafens Tegel. Die Korpusse sind aus Spanplatte aus dem Messebau. Die Fronten sind mit Bodenlinoleum aus der Lagerauflösung eines Bodenlegers belegt. Als Griffleisten dienen Messing-Teppichleisten, als Spritzschutz PVC-Fliesen.",
-      en: "Everything here is salvaged. The worktop is 40 mm plywood from the check-in counters of Berlin Tegel Airport. Carcasses are particle board from trade-fair construction. Fronts are faced with floor linoleum from a flooring fitter's stock clearance. The handles are brass carpet trims, and the splashback is made of PVC tiles.",
+      en: "Everything here is salvaged. The worktop is 40 mm plywood from the check-in counters of Berlin Tegel Airport. The cabinet bodies are particle board from old trade-fair stands. Fronts are faced with floor linoleum from a flooring fitter's stock clearance. The handles are brass carpet trims, and the splashback is made of PVC tiles.",
     },
   },
   {
@@ -78,7 +78,7 @@ const recentProjects: Project[] = [
     credits: ownDesign,
     description: {
       de: "Arbeitsplatte und Holzlisenen sind aus den alten Bürotischen der Bauherren gebaut, Buche-Leimholz. Die Fronten sind gerettete Spanplatte, belegt mit gerettetem Bodenlinoleum. Auch Korpusse und alle verdeckten Teile sind aus geretteter Spanplatte. Die Küche steht im KoDorf, einem genossenschaftlichen Bauprojekt anderthalb Stunden von Berlin.",
-      en: "Worktop and timber trims are made from the clients' old office desks, solid laminated beech. Fronts are salvaged particle board faced with reclaimed floor linoleum. Carcasses and all concealed parts are salvaged particle board as well. The kitchen is part of KoDorf, a cooperative housing project 90 minutes from Berlin.",
+      en: "Worktop and timber trims are made from the clients' old office desks, solid laminated beech. Fronts are salvaged particle board faced with reclaimed floor linoleum. The cabinet bodies and all concealed parts are salvaged particle board as well. The kitchen is part of KoDorf, a cooperative housing project 90 minutes from Berlin.",
     },
   },
   {
@@ -90,7 +90,7 @@ const recentProjects: Project[] = [
     credits: ownDesign,
     description: {
       de: "Die Korpusse sind aus Spanplatte aus dem Messebau, die Fronten mit Desktop-Linoleum belegt. Die Arbeitsplatte ist Spanplatte mit Boden-PVC als Belag. Die Griffe sind aus alten Feuerwehrschläuchen gefertigt. Alles gerettet.",
-      en: "Carcasses in particle board from trade-fair construction, fronts faced with Desktop linoleum. The worktop is particle board topped with PVC flooring. The handles are made from old fire hoses. All salvaged.",
+      en: "The cabinet bodies are particle board from old trade-fair stands, and the fronts are faced with Desktop linoleum. The worktop is particle board topped with PVC flooring. The handles are made from old fire hoses. All salvaged.",
     },
   },
   {
@@ -116,7 +116,7 @@ const recentProjects: Project[] = [
     note: { de: "Im selben Haus wie die Gewächshausküche", en: "Same building as the Greenhouse Kitchen" },
     description: {
       de: "Die Gitter sind individuell aus HIMACS gefräst, als Neuware. Alles Unsichtbare ist gerettet: Spanplatte aus dem Messebau und eine Unterkonstruktion aus Theaterlatten, die bei einer Materialrettung von Kubix geborgen wurden.",
-      en: "The grilles are individually milled from new HIMACS. Everything unseen is salvaged: particle board from trade-fair construction and a substructure of theatre battens recovered in a material rescue by Kubix.",
+      en: "The grilles are individually milled from new HIMACS. Everything unseen is salvaged: particle board from old trade-fair stands and a substructure of theatre battens recovered in a material rescue by Kubix.",
     },
   },
   {
@@ -164,7 +164,7 @@ const recentProjects: Project[] = [
     credits: { de: "Entwurf: Someplace Studio · Ausführungsplanung & Bau", en: "Design: Someplace Studio · detailing & build" },
     description: {
       de: "Die Fronten sind aus Edelstahl auf durchgefärbtem grauem Valchromat, beides Neuware. Die Unterkonstruktion der Bank und alle verdeckten Teile sind aus geretteter Spanplatte aus dem Messebau gebaut.",
-      en: "Fronts in stainless steel on through-coloured grey Valchromat, both newly sourced. The bench substructure and all concealed parts are built from particle board salvaged from trade-fair construction.",
+      en: "Fronts in stainless steel on through-coloured grey Valchromat, both newly sourced. The bench substructure and all concealed parts are built from particle board salvaged from old trade-fair stands.",
     },
   },
 ];
