@@ -61,7 +61,7 @@ const recentProjects: Project[] = [
     slug: "gewaechshauskueche",
     title: { de: shy("Gewächs|haus|küche"), en: shy("Green|house Kitchen") },
     type: { de: "Küche", en: "Kitchen" },
-    ...photos("gewaechshauskueche", 8),
+    ...photos("gewaechshauskueche", 6),
     place: "Berlin-Prenzlauer Berg, 2026",
     credits: { de: "Entwurf gemeinsam mit Hirsch Meyer Schindler Architekten, Ausführungsplanung & Bau", en: "Design with Hirsch Meyer Schindler Architekten, detailing & build" },
     description: {
