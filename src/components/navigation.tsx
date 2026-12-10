@@ -45,7 +45,8 @@ export function Navigation() {
   const links = text.links.map((link) => ({ ...link, href: localizedHref(locale, link.path) }));
   const isActive = (linkPath: string) => path === linkPath || path.startsWith(`${linkPath}/`);
   const isProjectPage = path.startsWith("/projects/");
-  const headerColor = open || (path === "/" && !pastHero) ? "text-ink" : isProjectPage && !pastHero ? "text-paper" : "text-paper mix-blend-difference";
+  const solidHeader = isProjectPage && pastHero && !open;
+  const headerColor = solidHeader ? "bg-paper text-ink" : open || (path === "/" && !pastHero) ? "text-ink" : isProjectPage && !pastHero ? "text-paper" : "text-paper mix-blend-difference";
 
   useEffect(() => {
     document.documentElement.lang = locale;
