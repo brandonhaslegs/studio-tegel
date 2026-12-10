@@ -41,15 +41,15 @@ export function HomeHeroCarousel({ slides }: { slides: Slide[] }) {
           </motion.div>
         </AnimatePresence>
       </div>
-      <div className="page-grid relative min-h-[75svh] grid-rows-[1fr_auto] pb-7 pt-28 md:pb-10 2xl:pt-[232px]">
+      <div className="page-grid relative min-h-[75svh] grid-rows-[1fr_auto_auto] md:grid-rows-[1fr_auto] pb-7 pt-28 md:pb-10 2xl:pt-[232px]">
         <div className="col-span-12 row-start-1 self-center md:col-span-9 md:col-start-3 2xl:col-span-10 2xl:col-start-1">
           <h1 className="headline home-hero-title">{text.title}</h1>
           <p className="project-copy mt-8 max-w-md">{text.intro}</p>
         </div>
-        <div className="col-span-5 row-start-2 mt-10 flex items-end gap-2 md:col-span-3" aria-label={text.position(activeIndex + 1, slides.length)}>
-          {slides.map((slide, index) => <button aria-label={text.slide(index + 1, slide.alt)} aria-pressed={activeIndex === index} className="flex h-4 w-4 items-center justify-center" key={slide.src} onClick={() => setActiveIndex(index)} type="button"><span className={`block h-2 w-2 rounded-full ${activeIndex === index ? "bg-ink" : "border border-ink"}`} /></button>)}
+        <div className="col-span-12 row-start-2 mt-10 flex flex-wrap items-end gap-1 md:col-span-6" aria-label={text.position(activeIndex + 1, slides.length)}>
+          {slides.map((slide, index) => <button aria-label={text.slide(index + 1, slide.alt)} aria-pressed={activeIndex === index} className="flex h-8 w-8 shrink-0 items-center justify-center md:h-11 md:w-11" key={slide.src} onClick={() => setActiveIndex(index)} type="button"><span className={`block h-2 w-2 rounded-full ${activeIndex === index ? "bg-ink" : "border border-ink"}`} /></button>)}
         </div>
-        <Link className="project-copy col-span-7 col-start-6 row-start-2 mt-10 block self-end text-right md:col-span-3 md:col-start-10" href={localizedHref(locale, `/projects/${activeSlide.slug}`)}>{activeSlide.alt}</Link>
+        <Link className="project-copy col-span-12 row-start-3 mt-4 block self-end text-right md:col-span-5 md:col-start-8 md:row-start-2 md:mt-10" href={localizedHref(locale, `/projects/${activeSlide.slug}`)}>{activeSlide.alt}</Link>
       </div>
     </section>
   );

@@ -74,7 +74,7 @@ export function Navigation() {
             {/* Between md and lg the last column is too narrow for Instagram and DE/EN; Instagram is in the footer. */}
             <a className="nav-text hidden hover:underline lg:block" href="https://www.instagram.com/studio_tegel/" rel="noreferrer" target="_blank">Instagram</a>
             <LanguageSwitch locale={locale} path={path} />
-            <button className="nav-text md:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="mobile-navigation">{open ? text.close : text.menu}</button>
+            <button className="nav-text -my-3 -mr-2 inline-flex min-h-11 min-w-11 items-center justify-center px-2 md:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="mobile-navigation">{open ? text.close : text.menu}</button>
           </div>
         </nav>
       </header>
