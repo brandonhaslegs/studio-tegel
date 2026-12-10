@@ -23,11 +23,12 @@ export function HomeHeroCarousel({ slides }: { slides: Slide[] }) {
   const locale = useLocale();
   const text = copy[locale];
   const [activeIndex, setActiveIndex] = useState(0);
+  const [selection, setSelection] = useState(0);
 
   useEffect(() => {
-    const interval = window.setInterval(() => setActiveIndex((index) => (index + 1) % slides.length), 5000);
-    return () => window.clearInterval(interval);
-  }, [slides.length]);
+    const timeout = window.setTimeout(() => setActiveIndex((index) => (index + 1) % slides.length), 5000);
+    return () => window.clearTimeout(timeout);
+  }, [activeIndex, selection, slides.length]);
 
   const activeSlide = slides[activeIndex];
 
@@ -47,7 +48,7 @@ export function HomeHeroCarousel({ slides }: { slides: Slide[] }) {
           <p className="project-copy mt-8 max-w-md">{text.intro}</p>
         </div>
         <div className="col-span-5 row-start-2 mt-10 flex items-end gap-2 md:col-span-3" aria-label={text.position(activeIndex + 1, slides.length)}>
-          {slides.map((slide, index) => <button aria-label={text.slide(index + 1, slide.alt)} aria-pressed={activeIndex === index} className="flex h-4 w-4 items-center justify-center" key={slide.src} onClick={() => setActiveIndex(index)} type="button"><span className={`block h-2 w-2 rounded-full ${activeIndex === index ? "bg-ink" : "border border-ink"}`} /></button>)}
+          {slides.map((slide, index) => <button aria-label={text.slide(index + 1, slide.alt)} aria-pressed={activeIndex === index} className="flex h-4 w-4 items-center justify-center" key={slide.src} onClick={() => { setActiveIndex(index); setSelection((count) => count + 1); }} type="button"><span className={`block h-2 w-2 rounded-full ${activeIndex === index ? "bg-ink" : "border border-ink"}`} /></button>)}
         </div>
         <Link className="project-copy col-span-7 col-start-6 row-start-2 mt-10 block self-end text-right md:col-span-3 md:col-start-10" href={localizedHref(locale, `/projects/${activeSlide.slug}`)}>{activeSlide.alt}</Link>
       </div>
