@@ -22,12 +22,18 @@ const copy: Localized<{ title: string; intro: string; position: (current: number
 export function HomeHeroCarousel({ slides }: { slides: Slide[] }) {
   const locale = useLocale();
   const text = copy[locale];
-  const [activeIndex, setActiveIndex] = useState(0);
+  const [activeIndex, updateActiveIndex] = useState(0);
+  const [selection, setSelection] = useState(0);
+
+  const setActiveIndex = (index: number) => {
+    updateActiveIndex(index);
+    setSelection((count) => count + 1);
+  };
 
   useEffect(() => {
-    const interval = window.setInterval(() => setActiveIndex((index) => (index + 1) % slides.length), 5000);
-    return () => window.clearInterval(interval);
-  }, [slides.length]);
+    const timeout = window.setTimeout(() => updateActiveIndex((index) => (index + 1) % slides.length), 5000);
+    return () => window.clearTimeout(timeout);
+  }, [activeIndex, selection, slides.length]);
 
   const activeSlide = slides[activeIndex];
 
